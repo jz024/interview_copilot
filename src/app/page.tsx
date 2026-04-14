@@ -1,9 +1,18 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+        <p className="w-full text-sm text-zinc-500 dark:text-zinc-400">
+          <Link
+            href="/dashboard"
+            className="font-medium text-zinc-950 underline-offset-4 hover:underline dark:text-zinc-50"
+          >
+            Interview Copilot → Dashboard
+          </Link>
+        </p>
         <Image
           className="dark:invert"
           src="/next.svg"
